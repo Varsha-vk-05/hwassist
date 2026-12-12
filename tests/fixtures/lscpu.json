@@ -1,0 +1,14 @@
+{"lscpu": [
+ {"field": "Architecture:", "data": "x86_64", "children": [
+   {"field": "CPU op-mode(s):", "data": "32-bit, 64-bit"}]},
+ {"field": "CPU(s):", "data": "8", "children": [
+   {"field": "On-line CPU(s) list:", "data": "0-7"}]},
+ {"field": "Vendor ID:", "data": "GenuineIntel", "children": [
+   {"field": "Model name:", "data": "Intel(R) Core(TM) i5-1135G7 @ 2.40GHz", "children": [
+     {"field": "Thread(s) per core:", "data": "2"},
+     {"field": "Core(s) per socket:", "data": "4"},
+     {"field": "Socket(s):", "data": "1"},
+     {"field": "CPU max MHz:", "data": "4200.0000"}]}]},
+ {"field": "L3 cache:", "data": "8 MiB"},
+ {"field": "Flags:", "data": "fpu vme avx avx2 aes vmx sse4_2"}
+]}
